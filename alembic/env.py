@@ -15,6 +15,8 @@ from app.db.base import Base
 
 # Importa CADA modelo, si no Alembic no lo detecta
 from app.api.user.models import User  
+from app.api.tickets.model import Ticket
+from app.api.organization.model import Organization
 
 config = context.config
 
